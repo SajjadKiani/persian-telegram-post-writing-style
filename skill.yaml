@@ -1,0 +1,5 @@
+name: "persian_telegram_post_style"
+title: "Persian Telegram Post Writing Style"
+description: "Write short Persian Telegram posts about AI tools, models and GitHub repositories in a direct, colloquial, useful style."
+category: "Work and knowledge"
+include_in_prompt: true
